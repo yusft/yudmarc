@@ -44,6 +44,10 @@ python -m pytest
 
 Testler internete çıkmaz.
 
+## Sorumluluk Reddi
+
+Bu araç eğitim ve savunma amaçlı geliştirilmiştir. Yalnızca sahibi olduğun ya da test etmek için açık izin aldığın sistemlerde kullan. Aracın kullanımından doğan tüm sorumluluk kullanıcıya aittir; geliştirici, yanlış kullanım veya ortaya çıkabilecek herhangi bir zarardan sorumlu tutulamaz.
+
 ## Lisans
 
 MIT
